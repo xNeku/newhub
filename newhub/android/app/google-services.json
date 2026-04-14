@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "521820676937",
+    "project_id": "newhub-2ec58",
+    "storage_bucket": "newhub-2ec58.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:521820676937:android:31f86759fbd251202a3098",
+        "android_client_info": {
+          "package_name": "com.example.newhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2dOp4uuiYEBbVLCtRffVub-lBLOk99Wc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
